@@ -5,6 +5,7 @@ Nanikoto is an anonymous platform to share your thoughts freely. It currently su
 - Publish
 - Like
 - Comment
+
 ...which simply set up as Nanikoto.
 
 ## Privacy
