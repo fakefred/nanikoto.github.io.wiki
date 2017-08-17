@@ -1,0 +1,1 @@
+(c) 2017 Nanikoto Inc. All Rights Reserved
